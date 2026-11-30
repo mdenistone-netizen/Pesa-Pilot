@@ -333,4 +333,9 @@ The preview checks (404s, headers, Android) are recorded below once run.
 **Preview status (26 Nov)**
 - Netlify reports "Deploy Preview ready" for `d61fd6c`.
 - PR #1 is still a **draft**; `main` = `8e33d44` (unchanged).
-- **Not yet verified on the real preview:** that internal addresses return 404 and that the 6 headers are present. The workspace network access to the preview domain was not approved, so these are owner phone checks (owner guide, DB-7 section) and stay **outstanding** until done.
+- **Real preview checks: PASSED** (owner, on the phone; reported 30 Nov). Internal addresses show "Page not found", the app opens normally, and the headers are present (owner guide, DB-7 section, checks 1–3).
+  - Results as reported by the owner. The workspace couldn't reach the preview, so Claude didn't observe them directly.
+
+**Still outstanding before CR-008 / DB-7 is fully verified:**
+- the Android owner tests (guide T1–T6, T14–T17);
+- the repository made private by the owner, then access re-verified (Claude, Netlify previews, PR #1, history, production unchanged).

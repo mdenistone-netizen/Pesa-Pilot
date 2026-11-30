@@ -72,7 +72,8 @@ The preview is **https://deploy-preview-1--pesa-pilot.netlify.app**. It is a sep
 - [ ] Preview rebuilt from the exact commit being released, and its status is "Deploy Preview ready".
 - [ ] Record the release commit hash here: `________`.
 - [ ] Confirm `main` is still `8e33d44`, so nothing slipped in.
-- [x] **Keep `docs/` (research, prototypes, demo data) off the live site:** **DB-7 implemented on the branch (DEC-031, CR-008).** Netlify publishes only `app/`. Verify on the preview before merge: internal addresses return 404, and the 6 headers are present (see CR-008 evidence).
+- [x] **Keep `docs/` (research, prototypes, demo data) off the live site:** **DB-7 implemented on the branch (DEC-031, CR-008).** Netlify publishes only `app/`. **Real preview checks PASSED** (owner, on the phone, 30 Nov): internal addresses not found, app opens, headers present.
+- [ ] **Android owner tests on the DB-7 preview** (owner guide T1–T6, T14–T17): **outstanding**.
 - [ ] **Repository made private by the owner** after DB-7 passes preview testing, then access re-verified (Claude, Netlify, PR #1, history, production unchanged). **Required before any production deployment** (owner, 26 Nov).
 - [ ] Owner has completed §3 and **explicitly approved**.
 

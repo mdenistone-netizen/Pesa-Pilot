@@ -325,3 +325,11 @@ These need Node and Playwright, which are pre-installed in Claude Code cloud ses
   - My first rollback test wrongly assumed Release 1 saves an upgrade on opening; it saves at the next save, which is existing behaviour. The test now saves first.
 - **Pushed `d61fd6c`:** Netlify "Deploy Preview ready"; PR #1 still a draft; `main` `8e33d44`.
 - **Not done:** the workspace network access to the preview domain was declined twice (the second request matched the owner's strict settings), so the real-preview 404 and header checks are now owner phone checks (guide, DB-7 section).
+
+### 2026-11-30 · DB-7 real-preview checks passed (owner)
+- The owner ran the DB-7 preview checks on their phone and reported the results as good: internal addresses not found, app opens, headers present. Recorded as **PASSED** (owner-reported; the workspace can't reach the preview).
+- **Still outstanding,** so DB-7 is **not yet fully verified:**
+  - the Android owner tests (guide T1–T6, T14–T17);
+  - the owner making the repository private, then Claude's re-verification.
+- **Verified via GitHub REST:** PR #1 open, draft, unmerged, head `10e6a7a`; `main` = `8e33d44`; Netlify "Deploy Preview ready". Production untouched.
+- Records updated: master, change register (CR-008), owner guide (DB-7 section), Release 1 checklist §5. No code change, merge, deployment or visibility change.

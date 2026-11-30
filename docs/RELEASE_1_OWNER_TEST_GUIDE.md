@@ -286,6 +286,8 @@ Send me, for example: "T1–T18 done; T8 unclear; T12 showed …; screenshots at
 ---
 
 ## DB-7 preview checks (CR-008; about 5 minutes)
+
+**Result: checks 1–3 PASSED.** The owner ran them on their phone (reported 30 Nov). **Check 4 (the short app check) is part of the Android owner tests, which are still outstanding.**
 These confirm on the **real** Netlify preview that only the app is published.
 
 **1. These addresses must show Netlify's "Page not found":**
